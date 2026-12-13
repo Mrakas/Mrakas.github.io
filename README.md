@@ -1,18 +1,9 @@
-# Marcus Kwan · Selected Works
+# Hohin Kwan · Academic homepage
 
-A bilingual, project-first archive for selected research systems and visual experiments.
+Static site served at https://mrakas.github.io.
 
-## Local development
+- `site/index.html` — the homepage (one self-contained file)
+- `site/tuibeizi/` — 推杯子 game
 
-```bash
-npm install
-npm run dev
-```
-
-## Publishing
-
-Pushing `main` builds a static Next.js export and deploys it to GitHub Pages.
-
-## Credits and license
-
-Adapted from [Magic Portfolio](https://github.com/once-ui-system/magic-portfolio) by Once UI under the included CC BY-NC 4.0 license.
+Pushing `main` deploys the `site/` folder to GitHub Pages; there is no build step.
+The previous Next.js site is kept on the `old-site-backup` branch.

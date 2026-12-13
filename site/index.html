@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hohin Kwan</title>
+<meta name="claude:search" content="An academic homepage for a PhD student working on code-generated visuals and video generation. It lists a short bio, research focus, news, publications with venues and links, and an education and experience timeline. Clean white layout with serif headings and a small generative line drawing rendered live by code. Also called a personal research website or academic CV page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16181c,#e9eaec);--mute:light-dark(#5b616b,#9aa1ab);--line:light-dark(#e4e6ea,#2a2e34);--soft:light-dark(#f4f6f9,#1a1d22);--acc:light-dark(#1f4fd1,#7ea2ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+h2{font-size:30px;margin-bottom:22px}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+header b{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--mute);font-size:15px;padding:10px 10px;border-radius:6px}
+nav a:hover{color:var(--ink);background:var(--soft);text-decoration:none}
+@media(max-width:620px){header{position:static}}
+</style>
+<header><div class="wrap"><b>Hohin Kwan</b>
+<nav><a href="#research">Research</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center;padding:56px 0 64px}
+.hero h1{font-size:50px;letter-spacing:-.01em}
+.cn{font-size:22px;color:var(--mute);font-family:"Source Serif 4",Georgia,serif;margin:6px 0 18px}
+.role{font-size:18px;margin:0 0 16px}
+.hero p{max-width:60ch}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links a{border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:15px;color:var(--ink);font-weight:500}
+.links a:hover{border-color:var(--acc);color:var(--acc);text-decoration:none}
+figure{margin:0;background:var(--soft);border-radius:18px;overflow:hidden;position:relative;aspect-ratio:1/1}
+canvas{display:block;width:100%;height:100%}
+figcaption{position:absolute;left:14px;bottom:12px;font-size:13px;color:var(--mute)}
+@media(max-width:820px){.hero{grid-template-columns:1fr;gap:32px;padding-top:36px}.hero h1{font-size:40px}figure{aspect-ratio:4/3}}
+</style>
+<main class="wrap">
+<div class="hero">
+<div>
+<h1>Hohin Kwan</h1>
+<div class="cn">关浩轩</div>
+<p class="role">PhD student, <a href="https://hkust.edu.hk">HKUST</a> MMLab</p>
+<p>I work on <strong>code-generated visuals</strong>: getting models to write the programs that draw images and videos. My view is that, with architectures fairly settled, progress comes from making a task <strong>verifiable</strong>. Once a task can be evaluated, it is well defined and can be improved with reinforcement learning. Most of my work builds those evaluations.</p>
+<p>I am advised by Anyi Rao and Harry Yang. Before HKUST, I did my MS at Beihang University with Si Liu, and interned on video understanding at Tencent WeChat.</p>
+<div class="links">
+<a href="mailto:marcuskwan2000@gmail.com">marcuskwan2000@gmail.com</a>
+<a href="https://github.com/mrakas">GitHub · mrakas</a>
+<a href="https://mrakas.github.io">mrakas.github.io</a>
+</div>
+</div>
+<figure><canvas id="art" aria-label="A slowly turning drawing of nested wavy rings, like clay on a potter's wheel, drawn live by code"></canvas><figcaption>Drawn live by about 30 lines of code on this page</figcaption></figure>
+</div>
+</main>
+
+<style>
+.focus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.focus h3{font-size:21px;margin-bottom:8px}
+.focus p{margin:0;color:var(--mute)}
+.focus div{border-top:2px solid var(--acc);padding-top:16px}
+@media(max-width:760px){.focus{grid-template-columns:1fr;gap:22px}}
+</style>
+<section id="research"><div class="wrap">
+<h2>Research</h2>
+<div class="focus">
+<div><h3>Code as the renderer</h3><p>Models that write programs (canvas, SVG, shaders, 3D scenes) to produce images and video, so every frame is editable and explainable.</p></div>
+<div><h3>Make it evaluable</h3><p>Benchmarks that turn fuzzy generation tasks into measurable ones: rebuild, edit, and judge against the original.</p></div>
+<div><h3>Video understanding</h3><p>Testing whether video models actually reason about what happens, not just what appears in a frame.</p></div>
+</div>
+</div></section>
+
+<style>
+.news{list-style:none;padding:0;margin:0;display:grid;gap:14px;max-width:820px}
+.news li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px}
+.news time{color:var(--mute);font-variant-numeric:tabular-nums;font-size:15px;padding-top:1px}
+</style>
+<section id="news"><div class="wrap">
+<h2>News</h2>
+<ul class="news" id="newsList"></ul>
+</div></section>
+
+<style>
+.pubs{display:grid;gap:30px}
+.pub{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px}
+.venue{font-size:14px;font-weight:600;color:var(--acc);padding-top:3px}
+.venue span{display:block;color:var(--mute);font-weight:400;margin-top:2px}
+.pub h3{font-size:20px;margin-bottom:6px;line-height:1.25}
+.au{color:var(--mute);font-size:15px;margin:0 0 6px}.au b{color:var(--ink);font-weight:600}
+.note{font-size:15px;margin:0 0 8px}
+.pl{display:flex;flex-wrap:wrap;gap:14px;font-size:15px}
+.pl em{color:var(--mute);font-style:normal}
+.fine{color:var(--mute);font-size:13px;margin-top:26px}
+@media(max-width:620px){.pub{grid-template-columns:1fr;gap:6px}}
+</style>
+<section id="publications"><div class="wrap">
+<h2>Publications</h2>
+<div class="pubs" id="pubList"></div>
+<p class="fine">Author lists shortened; see each paper for the full list.</p>
+</div></section>
+
+<style>
+.tl{display:grid;gap:18px;max-width:880px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:start}
+.row .yr{color:var(--mute);font-size:15px;font-variant-numeric:tabular-nums}
+.row h3{font-size:18px;font-family:Inter,system-ui,sans-serif;font-weight:600;line-height:1.3}
+.row p{margin:2px 0 0;color:var(--mute);font-size:15px}
+.bar{height:6px;background:var(--soft);border-radius:3px;margin-top:10px;position:relative}
+.bar i{position:absolute;top:0;bottom:0;background:var(--acc);border-radius:3px;opacity:.85}
+@media(max-width:620px){.row{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="experience"><div class="wrap">
+<h2>Education &amp; experience</h2>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:44px 0 56px}
+footer p{margin:0 0 6px;color:var(--mute)}
+</style>
+<footer id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:marcuskwan2000@gmail.com">marcuskwan2000@gmail.com</a></p>
+<p>GitHub: <a href="https://github.com/mrakas">github.com/mrakas</a></p>
+<p>The Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong</p>
+</div></footer>
+
+<script>
+{
+const news=[
+['Nov 2026','Our technical report <a href="https://arxiv.org/abs/2611.35062">Toward Social World Models</a> is on arXiv.'],
+['Nov 2026','Two new benchmarks, <b>ClayBench</b> and <b>ReelCodeBench</b>, are under review.'],
+['Sep 2026','Started my PhD at HKUST MMLab with Anyi Rao and Harry Yang.'],
+['2026','<a href="https://mrakas.github.io/video-mme-logical/">Video-MME-Logical</a> accepted to EMNLP 2026 Findings.']];
+document.getElementById('newsList').innerHTML=news.map(([d,t])=>`<li><time>${d}</time><div>${t}</div></li>`).join('');
+
+const pubs=[
+{v:'Under review',y:'2026',t:'ClayBench: Evaluating Text-to-Clay-to-Video Generation',a:'<b>Hohin Kwan</b>, …, Lvmin Zhang, Anyi Rao',n:'A benchmark for generating claymation-style video from text.',l:[['Project page coming soon']]},
+{v:'Under review',y:'2026',t:'ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?',a:'<b>Hohin Kwan</b>, Hongyu Li, …, Anyi Rao',n:'Tests whether frontier LLMs can rebuild a video as code, then edit it faithfully; edits are judged against the original video.',l:[['Project page coming soon']]},
+{v:'EMNLP 2026',y:'Findings',t:'Video-MME-Logical',a:'<b>Hohin Kwan</b>, et al.',n:'A benchmark for logical reasoning in video. Used for evaluation in the OpenMOSS MOSS and Tencent WeChat video technical reports.',l:[['Project page','https://mrakas.github.io/video-mme-logical/']]},
+{v:'Tech report',y:'arXiv 2026',t:'Toward Social World Models: Emergent Stories and Playable Cinematic Worlds',a:'Zoooo Team (incl. <b>Hohin Kwan</b>)',n:'',l:[['arXiv','https://arxiv.org/abs/2611.35062']]}];
+document.getElementById('pubList').innerHTML=pubs.map(p=>`<article class="pub"><div class="venue">${p.v}<span>${p.y}</span></div><div><h3>${p.t}</h3><p class="au">${p.a}</p>${p.n?`<p class="note">${p.n}</p>`:''}<div class="pl">${p.l.map(([k,u])=>u?`<a href="${u}">${k}</a>`:`<em>${k}</em>`).join('')}</div></div></article>`).join('');
+
+const s=2019,e=2031,pct=x=>((x-s)/(e-s)*100).toFixed(1);
+const tl=[
+['2026 –','PhD, HKUST MMLab','Advisors: Anyi Rao, Harry Yang',2026.67,2031],
+['2025.8 – 2025.12','Research intern, Tencent WeChat','Video understanding',2025.58,2025.95],
+['2023 – 2026','MS in Artificial Intelligence, Beihang University','ColaLAB, advisor: Si Liu',2023.67,2026.5],
+['2019 – 2023','BS in Artificial Intelligence, Jinan University','',2019.67,2023.5]];
+document.getElementById('tl').innerHTML=tl.map(([y,h,d,a,b])=>`<div class="row"><div class="yr">${y}</div><div><h3>${h}</h3>${d?`<p>${d}</p>`:''}<div class="bar"><i style="left:${pct(a)}%;width:${Math.max(1.5,pct(b)-pct(a))}%"></i></div></div></div>`).join('');
+
+const cv=document.getElementById('art'),cx=cv.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W=0,H=0,t=0;
+const fit=()=>{const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0)};
+const ro=new ResizeObserver(()=>{fit();draw()});ro.observe(cv);
+function draw(){
+  if(!W)return;
+  const cs=getComputedStyle(document.body),ink=cs.getPropertyValue('--ink').trim(),acc=cs.getPropertyValue('--acc').trim();
+  cx.clearRect(0,0,W,H);
+  const R=Math.min(W,H)*.4,n=26;
+  for(let k=0;k<n;k++){
+    const f=k/n,r=R*(.18+.82*f);
+    cx.beginPath();
+    for(let i=0;i<=180;i++){
+      const a=i/180*Math.PI*2;
+      const w=1+.09*Math.sin(5*a+t+f*6)+.05*Math.sin(9*a-t*1.3+f*4)*f;
+      const x=W/2+Math.cos(a)*r*w,y=H/2+Math.sin(a)*r*w*.92;
+      i?cx.lineTo(x,y):cx.moveTo(x,y);
+    }
+    cx.strokeStyle=k%6===5?acc:ink;cx.globalAlpha=k%6===5?.9:.18+.4*f;cx.lineWidth=k%6===5?1.6:1;cx.stroke();
+  }
+  cx.globalAlpha=1;
+}
+function loop(){t+=.006;draw();requestAnimationFrame(loop)}
+fit();draw();if(!still)requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
