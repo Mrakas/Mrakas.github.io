@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Research notes by Hohin Kwan on code-generated visuals, video understanding, and world models.">
+<title>Blog · Hohin Kwan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16181c,#e9eaec);--mute:light-dark(#5b616b,#9aa1ab);--line:light-dark(#e4e6ea,#2a2e34);--soft:light-dark(#f4f6f9,#1a1d22);--acc:light-dark(#1f4fd1,#7ea2ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+h2{font-size:30px;margin-bottom:22px}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+header b{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--mute);font-size:15px;padding:10px 10px;border-radius:6px}
+nav a:hover{color:var(--ink);background:var(--soft);text-decoration:none}
+@media(max-width:620px){header{position:static}}
+</style>
+<style>
+nav a[aria-current=page]{color:var(--acc);font-weight:600}
+header b a{color:var(--ink)}
+.blog{max-width:860px;margin:0 auto;padding:64px 20px 88px}
+.blog h1{font-size:44px;letter-spacing:-.02em}
+.intro{font-size:17px;max-width:68ch;color:var(--mute);margin:12px 0 44px}
+.entries{list-style:none;padding:0;margin:0}
+.entry{padding:26px 0;border-top:1px solid var(--line)}
+.entry time{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
+.entry h2{font-size:25px;line-height:1.25;margin:7px 0 9px}
+.entry h2 a{color:var(--ink)}.entry h2 a:hover{color:var(--acc)}
+.entry p{margin:0;color:var(--mute);max-width:74ch}
+.empty{border-top:1px solid var(--line);padding:28px 0;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px}
+@media(max-width:620px){.blog{padding-top:36px}.blog h1{font-size:36px}.entry h2{font-size:22px}.intro{margin-bottom:32px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><b><a href="/">Hohin Kwan</a></b>
+<nav aria-label="Main navigation"><a href="/#research">Research</a><a href="/#news">News</a><a href="/#publications">Publications</a><a href="/blog/" aria-current="page">Blog</a><a href="/#experience">Experience</a><a href="/#contact">Contact</a></nav>
+</div></header>
+<main class="blog">
+<h1>Blog</h1>
+<p class="intro">Research notes on code-generated visuals, video understanding, and world models.</p>
+<ul class="entries" id="posts" aria-label="Blog posts"></ul>
+<p class="empty" id="empty">No posts yet.</p>
+<noscript><p>Enable JavaScript to view the post list.</p></noscript>
+</main>
+<footer><div class="wrap">Hohin Kwan · <a href="/">Back to homepage</a></div></footer>
+<script>
+  // Publish a post by adding its title, ISO date, summary and page URL here.
+  // Use a page under /blog/ (or the canonical URL of an external research note).
+  const posts = [];
+  const ordered = posts.slice().sort((a,b)=>b.date.localeCompare(a.date));
+  const list = document.getElementById('posts');
+  document.getElementById('empty').hidden = ordered.length > 0;
+  for (const post of ordered) {
+    const row = document.createElement('li');
+    row.className = 'entry';
+    const time = document.createElement('time');
+    time.dateTime = post.date;
+    time.textContent = new Intl.DateTimeFormat('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(post.date+'T00:00:00Z'));
+    const title = document.createElement('h2');
+    const link = document.createElement('a');
+    link.href = post.url;
+    link.textContent = post.title;
+    title.append(link);
+    const summary = document.createElement('p');
+    summary.textContent = post.summary;
+    row.append(time,title,summary);
+    list.append(row);
+  }
+</script>
+</body>
+</html>
