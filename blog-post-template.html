@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ARTICLE_SUMMARY">
+<title>ARTICLE_TITLE · Hohin Kwan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16181c,#e9eaec);--mute:light-dark(#5b616b,#9aa1ab);--line:light-dark(#e4e6ea,#2a2e34);--soft:light-dark(#f4f6f9,#1a1d22);--acc:light-dark(#1f4fd1,#7ea2ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+h2{font-size:30px;margin-bottom:22px}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+header b{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--mute);font-size:15px;padding:10px 10px;border-radius:6px}
+nav a:hover{color:var(--ink);background:var(--soft);text-decoration:none}
+@media(max-width:620px){header{position:static}}
+</style>
+<style>
+header b a{color:var(--ink)}nav a[aria-current=page]{color:var(--acc)}
+article{max-width:780px;padding:56px 20px 88px;margin:0 auto}
+article h1{font-size:42px;line-height:1.15;letter-spacing:-.02em;margin:12px 0}
+article time,.byline{color:var(--mute);font-size:14px}
+article h2{font-size:28px;margin:36px 0 12px}
+article h3{font-size:22px;margin:24px 0 10px}
+article p,article li{line-height:1.72}
+article img,article video{display:block;max-width:100%;height:auto}
+article pre{background:var(--soft);padding:16px;overflow:auto;border-radius:8px}
+article blockquote{margin:20px 0;padding-left:16px;border-left:3px solid var(--line);color:var(--mute)}
+@media(max-width:620px){article{padding-top:32px}article h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><b><a href="/">Hohin Kwan</a></b><nav aria-label="Main navigation"><a href="/#research">Research</a><a href="/#publications">Publications</a><a href="/blog/" aria-current="page">Blog</a><a href="/#contact">Contact</a></nav></div></header>
+<main><article>
+<a href="/blog/">← All posts</a>
+<h1>ARTICLE_TITLE</h1>
+<p class="byline">Hohin Kwan · <time datetime="YYYY-MM-DD">MONTH DAY, YEAR</time></p>
+<p>ARTICLE_SUMMARY</p>
+<!-- Write the article here: use semantic headings, paragraphs, images and code blocks. -->
+</article></main>
+</body>
+</html>
